@@ -2,10 +2,10 @@
   "menu_title": "SYSTEM SELECT",
   "systems": [
     {
-      "name": "ARESS V1",
+      "name": "CRACK",
       "status": "ONLINE",
-      "lib_name": "lib",
-      "download_url": "here",
+      "lib_name": "Crack",
+      "download_url": "https://github.com/lionell1223/HAHA/releases/download/boboka/libCrack.so",
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
